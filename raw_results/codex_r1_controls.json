@@ -1,0 +1,219 @@
+{
+  "empirical_gradient_check": {
+    "0.0001": {
+      "empirical_abs_grad": 1.729598068436881e-06,
+      "theory_exact_abs_grad": 1.4758690856365642e-06,
+      "rel_err": 0.17191835323978474
+    },
+    "0.0003": {
+      "empirical_abs_grad": 1.4348429364140576e-05,
+      "theory_exact_abs_grad": 1.2315361252835808e-05,
+      "rel_err": 0.16508391995699326
+    },
+    "0.001": {
+      "empirical_abs_grad": 0.00010825123789098173,
+      "theory_exact_abs_grad": 0.00010903566108231332,
+      "rel_err": 0.007194189346359021
+    },
+    "0.003": {
+      "empirical_abs_grad": 0.0006129673764364562,
+      "theory_exact_abs_grad": 0.0006208250757542582,
+      "rel_err": 0.012656865234149028
+    },
+    "0.01": {
+      "empirical_abs_grad": 0.0029403258869959833,
+      "theory_exact_abs_grad": 0.0030174516560915587,
+      "rel_err": 0.02555990215779454
+    },
+    "0.03": {
+      "empirical_abs_grad": 0.010400867737769583,
+      "theory_exact_abs_grad": 0.010415167978880667,
+      "rel_err": 0.0013730206886803534
+    },
+    "0.1": {
+      "empirical_abs_grad": 0.036153396740148065,
+      "theory_exact_abs_grad": 0.03664793522965201,
+      "rel_err": 0.013494307016342183
+    },
+    "0.3": {
+      "empirical_abs_grad": 0.10902710937817542,
+      "theory_exact_abs_grad": 0.11171880627246687,
+      "rel_err": 0.02409349852635172
+    },
+    "1.0": {
+      "empirical_abs_grad": 0.3748216839584141,
+      "theory_exact_abs_grad": 0.3745121955853462,
+      "rel_err": 0.000826377289487628
+    }
+  },
+  "training_budget_summary": {
+    "500": {
+      "exch_cov90": 0.56,
+      "exch_is90": 37.15,
+      "nonexch_cov90": 0.844,
+      "nonexch_is90": 17.9
+    },
+    "1000": {
+      "exch_cov90": 0.662,
+      "exch_is90": 28.05,
+      "nonexch_cov90": 0.871,
+      "nonexch_is90": 16.33
+    },
+    "2000": {
+      "exch_cov90": 0.64,
+      "exch_is90": 30.1,
+      "nonexch_cov90": 0.921,
+      "nonexch_is90": 14.21
+    },
+    "4000": {
+      "exch_cov90": 0.695,
+      "exch_is90": 25.38,
+      "nonexch_cov90": 0.927,
+      "nonexch_is90": 13.95
+    }
+  },
+  "heat_2x2_decomposition": {
+    "HeatNPE_Exch": [
+      {
+        "seed": 0,
+        "positions": {
+          "0.20": {
+            "learnedMu_learnedCov": 0.978515625,
+            "exactMu_learnedCov": 1.0,
+            "learnedMu_exactCov": 0.337890625,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.70": {
+            "learnedMu_learnedCov": 0.599609375,
+            "exactMu_learnedCov": 0.794921875,
+            "learnedMu_exactCov": 0.775390625,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.85": {
+            "learnedMu_learnedCov": 0.65625,
+            "exactMu_learnedCov": 0.666015625,
+            "learnedMu_exactCov": 0.943359375,
+            "exactMu_exactCov": 0.95703125
+          }
+        }
+      },
+      {
+        "seed": 1,
+        "positions": {
+          "0.20": {
+            "learnedMu_learnedCov": 0.9921875,
+            "exactMu_learnedCov": 1.0,
+            "learnedMu_exactCov": 0.34765625,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.70": {
+            "learnedMu_learnedCov": 0.60546875,
+            "exactMu_learnedCov": 0.7890625,
+            "learnedMu_exactCov": 0.775390625,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.85": {
+            "learnedMu_learnedCov": 0.58203125,
+            "exactMu_learnedCov": 0.599609375,
+            "learnedMu_exactCov": 0.947265625,
+            "exactMu_exactCov": 0.95703125
+          }
+        }
+      },
+      {
+        "seed": 2,
+        "positions": {
+          "0.20": {
+            "learnedMu_learnedCov": 0.98046875,
+            "exactMu_learnedCov": 1.0,
+            "learnedMu_exactCov": 0.376953125,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.70": {
+            "learnedMu_learnedCov": 0.583984375,
+            "exactMu_learnedCov": 0.794921875,
+            "learnedMu_exactCov": 0.7890625,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.85": {
+            "learnedMu_learnedCov": 0.564453125,
+            "exactMu_learnedCov": 0.57421875,
+            "learnedMu_exactCov": 0.947265625,
+            "exactMu_exactCov": 0.95703125
+          }
+        }
+      }
+    ],
+    "HeatNPE_NonExch": [
+      {
+        "seed": 0,
+        "positions": {
+          "0.20": {
+            "learnedMu_learnedCov": 0.943359375,
+            "exactMu_learnedCov": 1.0,
+            "learnedMu_exactCov": 0.501953125,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.70": {
+            "learnedMu_learnedCov": 0.953125,
+            "exactMu_learnedCov": 0.9921875,
+            "learnedMu_exactCov": 0.77734375,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.85": {
+            "learnedMu_learnedCov": 0.94140625,
+            "exactMu_learnedCov": 0.953125,
+            "learnedMu_exactCov": 0.947265625,
+            "exactMu_exactCov": 0.95703125
+          }
+        }
+      },
+      {
+        "seed": 1,
+        "positions": {
+          "0.20": {
+            "learnedMu_learnedCov": 0.953125,
+            "exactMu_learnedCov": 1.0,
+            "learnedMu_exactCov": 0.48046875,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.70": {
+            "learnedMu_learnedCov": 0.953125,
+            "exactMu_learnedCov": 0.9921875,
+            "learnedMu_exactCov": 0.77734375,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.85": {
+            "learnedMu_learnedCov": 0.951171875,
+            "exactMu_learnedCov": 0.96484375,
+            "learnedMu_exactCov": 0.951171875,
+            "exactMu_exactCov": 0.95703125
+          }
+        }
+      },
+      {
+        "seed": 2,
+        "positions": {
+          "0.20": {
+            "learnedMu_learnedCov": 0.955078125,
+            "exactMu_learnedCov": 1.0,
+            "learnedMu_exactCov": 0.4765625,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.70": {
+            "learnedMu_learnedCov": 0.94921875,
+            "exactMu_learnedCov": 0.994140625,
+            "learnedMu_exactCov": 0.77734375,
+            "exactMu_exactCov": 0.923828125
+          },
+          "0.85": {
+            "learnedMu_learnedCov": 0.94921875,
+            "exactMu_learnedCov": 0.958984375,
+            "learnedMu_exactCov": 0.951171875,
+            "exactMu_exactCov": 0.95703125
+          }
+        }
+      }
+    ]
+  }
+}

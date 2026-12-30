@@ -1,0 +1,13 @@
+{
+  "theorem_1a_invertible_invariance": "PASS",
+  "theorem_1b_exact_multidim_stationary_point": {
+    "status": "PASS",
+    "dimension_verified": 3,
+    "cross_terms_included": true,
+    "s0_star_sq": "sig^2 + sum_k c_k * lam_k",
+    "exact_grad_at_s0_star": "-c_j * lam_j^2 / (s0_star^4)",
+    "lim_grad_over_lam1": "0",
+    "lim_grad_over_lam1_sq": "-tau**2*(N*lam2*tau**2 + sig**2)*(N*lam3*tau**2 + sig**2)*(N**2*lam2*lam3*tau**4 + N*lam2*sig**2*tau**2 + N*lam3*sig**2*tau**2 + sig**4)/(sig**4*(N**2*lam2*lam3*tau**4 + 2*N*lam2*lam3*tau**4 + N*lam2*sig**2*tau**2 + N*lam3*sig**2*tau**2 + lam2*sig**2*tau**2 + lam3*sig**2*tau**2 + sig**4)**2)"
+  },
+  "theorem_2_balanced_gram_and_nested_floor": "PASS"
+}
